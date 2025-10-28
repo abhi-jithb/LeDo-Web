@@ -1,14 +1,14 @@
-/*
-Tailwind CSS Directives: These are necessary for Vite/PostCSS to build the utility classes used in LeDoApp.jsx.
-*/
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* 
+ * Tailwind CSS v4 - Import the framework
+ * This replaces the old @tailwind directives from v3
+ */
+@import "tailwindcss";
 
 /* Custom body styling for a clean page background */
 body {
     margin: 0;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     background-color: #f7f7f9;
@@ -17,4 +17,5 @@ body {
 /* Ensure the root element takes full height */
 #root {
     min-height: 100vh;
+    width: 100%;
 }
